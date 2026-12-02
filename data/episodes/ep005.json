@@ -1,0 +1,153 @@
+{
+  "id": "EP005",
+  "series": "Forgotten Jobs",
+  "title": "No Beak",
+  "era": "1665",
+  "place": "London, England",
+  "post_date": "2027-01-08",
+  "summary": "A London physician who stayed through the Great Plague: medicine at dawn, a house full of patients, then visits to shut-up houses marked with a red cross, with resin burning on the coals. No beaked mask: that costume is recorded in Italy and southern France, with no good evidence it was worn in London.",
+  "sources": [
+    {
+      "type": "primary",
+      "citation": "Nathaniel Hodges, Loimologia: or, an Historical Account of the Plague in London in 1665, trans. John Quincy (1720), Project Gutenberg #40106",
+      "url": "https://archive.org/download/loimologiaoranhi40106gut/40106-8.txt"
+    },
+    {
+      "type": "archive",
+      "citation": "Marion Maria Ruisinger, \"The Plague Doctor's Mask in the German Museum for the History of Medicine, Ingolstadt\", NTM (2020)",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8156585/"
+    },
+    {
+      "type": "academic",
+      "citation": "The Public Domain Review, \"Plague Doctor Costumes\" (Paul Fürst, Doctor Schnabel von Rom, c. 1656)",
+      "url": "https://publicdomainreview.org/collection/plague-doctor-costumes"
+    },
+    {
+      "type": "academic",
+      "citation": "HistoryExtra (BBC History Revealed), \"Why did 17th-century plague doctors wear peculiar beaked masks?\"",
+      "url": "https://www.historyextra.com/period/stuart/why-did-17th-century-plague-doctors-wear-peculiar-beaked-masks/"
+    },
+    {
+      "type": "academic",
+      "citation": "Royal College of Physicians, \"The beak doctors\"",
+      "url": "https://www.rcp.ac.uk/news-and-media/news-and-opinion/the-beak-doctors"
+    },
+    {
+      "type": "academic",
+      "citation": "Royal College of Physicians, Inspiring Physicians: Nathaniel Hodges",
+      "url": "https://history.rcp.ac.uk/inspiring-physicians/nathaniel-hodges"
+    },
+    {
+      "type": "primary",
+      "citation": "Orders conceived and published by the Lord Major and Aldermen of the City of London, concerning the infection of the plague (James Flesher, 1665), Project Gutenberg #72934",
+      "url": "https://gutenberg.pglaf.org/cache/epub/72934/pg72934.txt"
+    },
+    {
+      "type": "primary",
+      "citation": "Samuel Pepys, Diary, 7 June, 6 and 20 September 1665, with Latham and Matthews annotations",
+      "url": "https://www.pepysdiary.com/diary/1665/06/07/"
+    },
+    {
+      "type": "archive",
+      "citation": "Royal Museums Greenwich, \"The Great Plague\"",
+      "url": "https://www.rmg.co.uk/stories/topics/great-plague"
+    },
+    {
+      "type": "primary",
+      "citation": "College of Physicians, Certain Necessary Directions as well for the Cure of the Plague as for Preventing the Infection (1665), archive.org",
+      "url": "https://archive.org/stream/bim_early-english-books-1641-1700_certain-necessary-direct_1665_0/bim_early-english-books-1641-1700_certain-necessary-direct_1665_0_djvu.txt"
+    },
+    {
+      "type": "academic",
+      "citation": "Wellcome Collection, article on plague doctors and miasma",
+      "url": "https://wellcomecollection.org/articles/XGaG2hAAANfAsTGg"
+    },
+    {
+      "type": "academic",
+      "citation": "Royal College of Physicians, \"Dr Hodges: buboes, bloodletting and a revolution in treatment at the Black Death's return\"",
+      "url": "https://www.rcp.ac.uk/news-and-media/news-and-opinion/dr-hodges-buboes-bloodletting-and-a-revolution-in-treatment-at-the-black-death-s-return"
+    },
+    {
+      "type": "primary",
+      "citation": "The National Archives, Education, \"The Great Plague\" (PDF)",
+      "url": "https://cdn.nationalarchives.gov.uk/documents/education/plague.pdf"
+    },
+    {
+      "type": "archive",
+      "citation": "London Museum, \"The Great Plague of 1665\"",
+      "url": "https://www.londonmuseum.org.uk/collections/london-stories/the-great-plague-of-1665/"
+    },
+    {
+      "type": "academic",
+      "citation": "Edward Worth Library, Dublin, infectious diseases exhibition",
+      "url": "https://infectiousdiseases.edwardworthlibrary.ie/?p=42"
+    },
+    {
+      "type": "academic",
+      "citation": "Institut Pasteur, \"Alexandre Yersin, the man who discovered the bacterium responsible for plague\"",
+      "url": "https://www.pasteur.fr/en/research-journal/news/alexandre-yersin-man-who-discovered-bacterium-responsible-plague"
+    },
+    {
+      "type": "academic",
+      "citation": "Whipple Library, University of Cambridge, \"Personifying Plague\", Case Three: Yersinia pestis",
+      "url": "https://www.whipplelib.hps.cam.ac.uk/special/exhibitions-and-displays/personifying-plague/case-3"
+    },
+    {
+      "type": "archive",
+      "citation": "V&A, \"Sir Paul Pindar's house\"",
+      "url": "https://www.vam.ac.uk/articles/sir-paul-pindars-house"
+    },
+    {
+      "type": "archive",
+      "citation": "London Museum, candle snuffer (scissor snuffer)",
+      "url": "https://www.londonmuseum.org.uk/collections/v/object-107803/candle-snuffer-scissor-snuffer"
+    },
+    {
+      "type": "academic",
+      "citation": "J. Twigg, \"Epidemics in London\", History in Focus, Institute of Historical Research",
+      "url": "https://archives.history.ac.uk/history-in-focus/Medical/epitwig.html"
+    },
+    {
+      "type": "archive",
+      "citation": "London Museum, wine bottle, c. 1650 (A12111)",
+      "url": "https://www.londonmuseum.org.uk/collections/v/object-148282/bottle-wine-bottle"
+    },
+    {
+      "type": "archive",
+      "citation": "V&A, coat and breeches, 1680s (O13921)",
+      "url": "https://collections.vam.ac.uk/item/O13921/coat-and-breeches-unknown/"
+    },
+    {
+      "type": "academic",
+      "citation": "Folger Shakespeare Library, Shakespeare & Beyond, \"12 Shakespeare quotes about food and drink\" (Amanda Herbert)",
+      "url": "https://www.folger.edu/blogs/shakespeare-and-beyond/12-shakespeare-quotes-food-drink/"
+    },
+    {
+      "type": "archive",
+      "citation": "Wellcome Collection, \"Theriac: an ancient brand\"",
+      "url": "https://wellcomecollection.org/stories/theriac--an-ancient-brand-"
+    },
+    {
+      "type": "archive",
+      "citation": "V&A, doublet, 1660-1665 (O15593)",
+      "url": "https://collections.vam.ac.uk/item/O15593/doublet-unknown/"
+    },
+    {
+      "type": "archive",
+      "citation": "V&A, doublet, 1650-1665 (O85964)",
+      "url": "https://api.vam.ac.uk/v2/object/O85964"
+    },
+    {
+      "type": "academic",
+      "citation": "Fashion History Timeline (FIT), \"1660-1669\"",
+      "url": "https://fashionhistory.fitnyc.edu/1660-1669/"
+    },
+    {
+      "type": "archive",
+      "citation": "Wellcome Collection, portrait of Thomas Sydenham (M0006309)",
+      "url": "https://wellcomecollection.org/works/a8s286ey"
+    }
+  ],
+  "corrections": [],
+  "simplified": "The physician is a composite who follows Nathaniel Hodges's own account of his day; not every physician kept that routine, and the electuary, lozenges and sack are his. Hodges was one of the physicians who stayed, but whether the City formally appointed and paid him in 1665 is unclear in the sources we read, so the film does not say he was paid by the City. The mask: the beaked costume is recorded in Italy and southern France from the 1650s; the film says there is no good evidence it was worn in London, which rests on a historian's statement and on the silence of London's first-hand accounts, not on a document that rules it out. The old story that a French physician, Charles de Lorme, invented it in 1619 rests on later retellings and is left out. The film puts the street fires (ordered in early September) on the same day as Hodges's routine. Remedies are shown as what physicians believed then; the film states the real cause was found only in 1894. The opening of a swelling is spoken, never shown."
+}

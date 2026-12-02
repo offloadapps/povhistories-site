@@ -5,7 +5,7 @@
   "era": "79 CE",
   "place": "Pompeii, Roman Italy",
   "post_date": "2027-01-05",
-  "summary": "In a Pompeii fullery, you tread wool in tubs of stale urine, then rinse, brush, bleach it over sulphur and press it. Most fullers here were enslaved.",
+  "summary": "In a Pompeii fullery, you tread wool in tubs of stale urine and fuller's earth, then rinse, brush, bleach it over sulphur and press it.",
   "sources": [
     {
       "type": "archive",
@@ -51,8 +51,43 @@
       "type": "academic",
       "citation": "Pilli E., Vai S. et al., \"Ancient DNA challenges prevailing interpretations of the Pompeii plaster casts\", Current Biology 34(22):5307-5318.e7, 2024, doi:10.1016/j.cub.2024.10.007",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11627482/"
+    },
+    {
+      "type": "academic",
+      "citation": "M. Flohr, \"How Roman fullers did not collect their urine\" (2014 repost of his 2007 chapter text)",
+      "url": "https://mikoflohr.org/blog/2014/01/04/how-roman-fullers-did-not-collect-their-urine"
+    },
+    {
+      "type": "academic",
+      "citation": "M. Flohr, \"Exploring the limits of skilled craftsmanship: the fullonicae of Roman Italy\", in N. Monteix and N. Tran (eds.), Les savoirs professionnels des gens de métier (Centre Jean Bérard, 2011), pp. 87-100",
+      "url": "https://books.openedition.org/pcjb/5127"
+    },
+    {
+      "type": "primary",
+      "citation": "Macrobius, Saturnalia 3.16.15 (quoting C. Titius), Latin text, LacusCurtius",
+      "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Macrobius/Saturnalia/3*.html"
+    },
+    {
+      "type": "primary",
+      "citation": "Seneca, Moral Letters to Lucilius 15.4, trans. R. M. Gummere, Wikisource",
+      "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_15"
+    },
+    {
+      "type": "primary",
+      "citation": "Apuleius, Metamorphoses 9.24, trans. W. Adlington (1566), Pomona College",
+      "url": "https://pages.pomona.edu/~cmc24747/sources/apuleius/ga_9.htm"
+    },
+    {
+      "type": "primary",
+      "citation": "Strabo, Geography 5.4.8, Loeb (1923), LacusCurtius",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/5D*.html"
+    },
+    {
+      "type": "archive",
+      "citation": "Museo Galileo (IMSS), \"Homo Faber: Pompeii\", fabrics section (fullery of Veranius Hypsaeus frescoes)",
+      "url": "https://imss.fi.it/pompei/natura/ena7.html"
     }
   ],
   "corrections": [],
-  "simplified": "The worker is a composite. Recipes varied: urine, nitrum, potash and fuller's earth were all used, and no step-by-step manual survives. The order of washing, rinsing, drying, brushing, sulphur, earth and pressing follows Smith and Pliny and is the standard scholarly reading, not a recorded routine."
+  "simplified": "The worker is a composite whose legal status the film leaves open: the sources disagree. Recipes varied: urine, fuller's earth and other alkalis were all used, and no step-by-step manual survives. The order washing, rinsing, drying, brushing, sulphur, earth, pressing follows Pliny, Smith and Flohr's three phases (soaping, rinsing, finishing), and sulphuring was probably optional. How fullers obtained their urine is unknown."
 }

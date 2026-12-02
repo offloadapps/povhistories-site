@@ -1,0 +1,98 @@
+{
+  "id": "EP004",
+  "series": "Forgotten Jobs",
+  "title": "The Man Who Lit the Street",
+  "era": "1887",
+  "place": "Shoreditch, London",
+  "post_date": "2027-01-07",
+  "summary": "In 1880s Shoreditch, you light the parish's gas street lamps at dusk with a flame on a long stick, put them out at dawn, and clean them from a ladder by day.",
+  "sources": [
+    {
+      "type": "primary",
+      "citation": "Vestry of St Leonard, Shoreditch, Annual Report of the Medical Officer of Health (with the Lighting Department), 1897, p. 201",
+      "url": "https://wellcomelibrary.org/moh/report/b20056874/206"
+    },
+    {
+      "type": "primary",
+      "citation": "Vestry of St Leonard, Shoreditch, MOH report 1891, incl. Inspector Doughty's Lighting Department report (25 Mar 1892)",
+      "url": "https://wellcomelibrary.org/moh/report/b20056850/158"
+    },
+    {
+      "type": "primary",
+      "citation": "Vestry of St Leonard, Shoreditch, MOH report 1887, public lighting accounts 1887–88",
+      "url": "https://wellcomelibrary.org/moh/report/b20056813/68"
+    },
+    {
+      "type": "primary",
+      "citation": "Vestry of St Leonard, Shoreditch, MOH report 1882, public lighting accounts 1882–83",
+      "url": "https://wellcomelibrary.org/moh/report/b2005676x/50"
+    },
+    {
+      "type": "primary",
+      "citation": "Vestry of Paddington, MOH report 1887, public lighting accounts 1887–88, p. 165",
+      "url": "https://wellcomelibrary.org/moh/report/b19955388/144"
+    },
+    {
+      "type": "primary",
+      "citation": "Vestry of Paddington, Report 1891–92, \"Miscellaneous tools in use in the Public Lighting Department. In daily use by Lamplighters\"",
+      "url": "https://wellcomelibrary.org/moh/report/b1995542x/104"
+    },
+    {
+      "type": "archive",
+      "citation": "London Museum, \"How gas lamps illuminated London\" (London Stories)",
+      "url": "https://www.londonmuseum.org.uk/collections/london-stories/gas-lamps-illuminated-london/"
+    },
+    {
+      "type": "archive",
+      "citation": "Lincoln's Inn Library and Archives, \"Illuminating the Inn\", Archive of the Month, December 2016",
+      "url": "https://www.lincolnsinn.org.uk/library-archives/archive-of-the-month/december-2016-illuminating-the-inn/"
+    },
+    {
+      "type": "academic",
+      "citation": "The Building Conservation Directory, \"Georgian and Victorian Street Lighting\"",
+      "url": "https://www.buildingconservation.com/articles/street-lighting/street-lighting.htm"
+    },
+    {
+      "type": "academic",
+      "citation": "William Sugg history, \"The real story behind the gas lamps and lamplighters in Mary Poppins Returns\"",
+      "url": "https://williamsugghistory.co.uk/the-real-story-behind-the-gas-lamps-lamplighters-in-mary-poppins-returns/"
+    },
+    {
+      "type": "academic",
+      "citation": "William Sugg history, \"The Windsor Lamp\"",
+      "url": "https://williamsugghistory.co.uk/?page_id=96"
+    },
+    {
+      "type": "first-person",
+      "citation": "A. R. Bennett, London and Londoners in the Eighteen-Fifties and Sixties (T. Fisher Unwin, 1924), p. 57–58, as transcribed in a comment on The Victorianist (15 May 2012). Book text not yet confirmed",
+      "url": "https://thevictorianist.blogspot.com/2010/10/victorian-lamplighter.html"
+    },
+    {
+      "type": "academic",
+      "citation": "J. Tucker, \"In 'Mary Poppins Returns,' an ode to the gas lamp\", The Conversation, 2018",
+      "url": "https://theconversation.com/in-mary-poppins-returns-an-ode-to-the-gas-lamp-108655"
+    },
+    {
+      "type": "archive",
+      "citation": "Science Museum Group, \"Gas street lamp, made by W. Parkinson & Co., c.1870\", object Y1991.29.1",
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8407880/gas-street-lamp"
+    },
+    {
+      "type": "archive",
+      "citation": "Hackney Council, Hoxton Street Conservation Area Appraisal and Management Plan (September 2023)",
+      "url": "https://hackney.moderngov.co.uk/documents/s85868/14-1%20Appendix%20A%20-%20Hoxton%20Street%20Conservation%20Area%20Appraisal%20and%20Management%20Plan.pdf"
+    },
+    {
+      "type": "archive",
+      "citation": "Hackney Council, Beck Road Conservation Area Appraisal and Management Plan (July 2021)",
+      "url": "https://hackney.moderngov.co.uk/documents/s75165/17a%20APPENDIX%20A%20Beck%20Road%20Conservation%20Area%20Appraisal%20Management%20Plan.pdf"
+    },
+    {
+      "type": "archive",
+      "citation": "Science Museum Group, \"Simmance-Abady momentary flash lamplighter's torch for incandescent gas street lighting\", patented 1899, object 1976-19",
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co42976/simmance-abady-momentary-flash-lamplighters-torch-for-incandescent-gas-street-lighting"
+    }
+  ],
+  "corrections": [],
+  "simplified": "The worker is a composite paid by the Shoreditch vestry. Lamplighting was organised differently across London's parishes and companies, and the \"hundred lamps\" and the foreman come from Shoreditch's 1897 report. How the lighting stick opened the gas cock in the 1880s is not recorded in any source we opened, so the film shows the flame entering the lantern and the gas catching, without the cock. Ladders were still issued to every lamplighter; the film uses the ladder only for daytime cleaning, although some lamplighters also lit lamps from ladders, the older method. The burner is drawn as the fishtail flame that period sources describe; the street in 1887 may already have had some other burners."
+}

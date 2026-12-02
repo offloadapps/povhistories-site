@@ -5,7 +5,7 @@
   "era": "c. 1150 BCE",
   "place": "Deir el-Medina, Thebes, New Kingdom Egypt",
   "post_date": "2027-01-06",
-  "summary": "In the village of the royal tomb builders at Thebes, it is your turn to stay home and take in the deliveries: firewood, water and the month's pay in grain. Then you write it down on a flake of limestone.",
+  "summary": "In the village of the royal tomb builders at Thebes, you stay home to take in the deliveries at the gate: firewood, water brought by donkey, and the month's pay in grain. Then you write it down on a flake of limestone.",
   "sources": [
     {
       "type": "academic",
@@ -14,7 +14,7 @@
     },
     {
       "type": "primary",
-      "citation": "Museo Egizio, Turin, \"Highlights: Turin Strike Papyrus\" (Papyrus Cat. 1880)",
+      "citation": "Museo Egizio, Turin, \"Highlights: Turin Strike Papyrus\"",
       "url": "https://collezionepapiri.museoegizio.it/en-GB/section/Papyrus-Collection/History-and-content/Highlights-Turin-Strike-Papyrus/"
     },
     {
@@ -34,7 +34,7 @@
     },
     {
       "type": "first-person",
-      "citation": "Things That Talk (Leiden University), \"A workmen's community\", \"Firewood\" and \"Ptahmose the woodcutter\" (hieratic ostracon)",
+      "citation": "Things That Talk (Leiden University), \"Firewood\" and \"Ptahmose the woodcutter\" (hieratic ostracon)",
       "url": "https://thingsthattalk.net/en/zone/ancient-writing/t/ttt:Tjsfwr/m/firewood"
     },
     {
@@ -54,7 +54,7 @@
     },
     {
       "type": "academic",
-      "citation": "A. Morez Jacobs et al., \"Whole-genome ancestry of an Old Kingdom Egyptian\", Nature (2025), doi:10.1038/s41586-025-09195-5",
+      "citation": "A. Morez Jacobs et al., \"Whole-genome ancestry of an Old Kingdom Egyptian\", Nature (2025)",
       "url": "https://orca.cardiff.ac.uk/id/eprint/179503/1/s41586-025-09195-5.pdf"
     },
     {
@@ -64,20 +64,60 @@
     },
     {
       "type": "academic",
-      "citation": "Rawi Magazine, \"Slow Fashion\" (ancient Egyptian linen clothing)",
+      "citation": "Rawi Magazine, \"Slow Fashion\"",
       "url": "https://rawi-publishing.com/articles/slow_fashion"
     },
     {
       "type": "academic",
-      "citation": "Fabrics of Dependency (BCDSS, University of Bonn), Deir el-Medina textiles",
+      "citation": "Fabrics of Dependency (University of Bonn), Deir el-Medina textiles",
       "url": "https://fabrics-of-dependency.uni-bonn.de/en/?p=503"
     },
     {
       "type": "archive",
-      "citation": "LACMA, \"Ostracon detailing the delivery of groceries to Deir el Medina\" (limestone, 1200-1150 BCE), Google Arts & Culture",
+      "citation": "LACMA, \"Ostracon detailing the delivery of groceries to Deir el Medina\" (1200-1150 BCE), Google Arts & Culture",
       "url": "https://artsandculture.google.com/asset/ostracon-detailing-the-delivery-of-groceries-to-deir-el-medina/RQHmU_PRcY-6Tg"
+    },
+    {
+      "type": "academic",
+      "citation": "J. Driaux, \"Water supply of ancient Egyptian settlements: the role of the state\", Water History (2016), PMC copy",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4811298"
+    },
+    {
+      "type": "academic",
+      "citation": "University of Basel, MISR mission (Siptah–Ramses X), \"Workers' huts in the Valley of the Kings\"",
+      "url": "https://daw.philhist.unibas.ch/en/egyptology/research/research-projects/misr-mission-siptah-ramses-x/worker-huts/"
+    },
+    {
+      "type": "academic",
+      "citation": "K. Brooker, MPhil thesis, University of Birmingham (2009), on Deir el-Medina houses",
+      "url": "https://etheses.bham.ac.uk/id/eprint/404/1/Brooker09MPhil_A1a.pdf"
+    },
+    {
+      "type": "archive",
+      "citation": "University of Memphis, Institute of Egyptian Art & Archaeology, scribe's palette",
+      "url": "https://www.memphis.edu/egypt/exhibit/palette.php"
+    },
+    {
+      "type": "academic",
+      "citation": "\"Skilled Workers at Deir el Medina\", World Eras, encyclopedia.com",
+      "url": "https://encyclopedia.com/history/news-wires-white-papers-and-books/skilled-workers-deir-el-medina"
+    },
+    {
+      "type": "academic",
+      "citation": "ancient-egypt.co.uk, \"Deir el Medina\", page 4",
+      "url": "https://ancient-egypt.co.uk/Deir%20el%20Medina/pages/deir_el_medina_4.htm"
+    },
+    {
+      "type": "academic",
+      "citation": "Michigan State University, DAEA, \"Deir el-Medina\"",
+      "url": "https://msu-anthropology.github.io/daea/sites/Deir%20el-Medina"
+    },
+    {
+      "type": "academic",
+      "citation": "\"Emmer and barley prices in the late New Kingdom: A Ramessid Price Paradox Resolved\", VUB research portal (abstract)",
+      "url": "https://researchportal.vub.be/en/publications/emmer-and-barley-prices-in-the-late-new-kingdom-a-ramessid-price-/"
     }
   ],
   "corrections": [],
-  "simplified": "The workman is a composite. The duty of staying home to receive deliveries rotated through the crew; the film puts the firewood, water and the month's grain on the same morning, which compresses deliveries that came on their own schedules. Wage figures varied with rank and period; \"about four sacks of emmer and one and a half of barley\" is the commonly cited workman's ration. The kitchen layout and grinding stone follow the village's excavated houses in general, not one house."
+  "simplified": "The workman is a composite. Receiving deliveries at the gate fell to a guard or doorkeeper and, in one reading, to a workman excused from the tomb for the day. The film puts the firewood, water and the month's grain on the same morning, which compresses deliveries that came on their own schedules. Wage amounts varied with rank and period, and sources disagree on how much was emmer and how much barley, so the film says only \"sacks of emmer wheat and barley\". The days on and off at the tomb are disputed between sources; the film says only that the crew slept in huts in the valley during the working stretch. Kitchen layout, oven and grinding stone follow the village's houses in general, not one house. Where the water came from is unknown, so the film does not say."
 }
