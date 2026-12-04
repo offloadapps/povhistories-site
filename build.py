@@ -10,7 +10,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 ROOT = Path(__file__).parent
-ORDER = [("first-person", "First-person accounts"), ("primary", "Primary sources"), ("academic", "Scholarship"), ("archive", "Museums and archives")]
+ORDER = [("first-person", "First-person accounts"), ("primary", "Primary sources"), ("academic", "Scholarship"), ("archive", "Museums and archives"), ("reference", "Reference reading")]
 HEAD = ('<link rel="preconnect" href="https://fonts.googleapis.com">'
         '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
         '<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">')
