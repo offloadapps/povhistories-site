@@ -1,0 +1,78 @@
+{
+  "id": "EP008",
+  "series": "Forgotten Jobs",
+  "title": "Paper from Bark",
+  "era": "1798",
+  "place": "A farming village in Iwami province (western Shimane), Japan",
+  "post_date": "2027-01-11",
+  "summary": "You make hanshi paper by hand in an Iwami village in 1798, the year a guidebook printed in Osaka showed every step and called hanshi women's work. Bark is steamed, scraped, washed and beaten; the fibre goes into a vat with a slippery root sap; you dip and rock a horsehair-laced bamboo screen, stack the wet sheets and brush them onto boards to dry in the sun.",
+  "sources": [
+    {
+      "type": "primary",
+      "citation": "Kunisaki Jihei (comp.), Seichūan Tōkei (Niwa Tōkei, ill.), Kamisuki Chōhōki (紙漉重宝記), Osaka, 1798. Tohoku University Library, Kano Collection, scans THKK-61825, spreads 7–17 and 22 (CC BY 4.0)",
+      "url": "https://touda.tohoku.ac.jp/collection/en/database/library/public/10010000021134"
+    },
+    {
+      "type": "archive",
+      "citation": "Tohoku University Library, catalogue record for Kamisuki Chōhōki (same object as S1)",
+      "url": "https://touda.tohoku.ac.jp/collection/en/database/library/public/10010000021134"
+    },
+    {
+      "type": "academic",
+      "citation": "Miho Tadao and Miho Satoko, “書写素材史の研究” (on Kamisuki Chōhōki), Memoirs of the Faculty of Education, Shimane University 34 (2000), pp. 11–31, abstract",
+      "url": "https://ir.lib.shimane-u.ac.jp/journals/E-MLS/v/34/item/1101"
+    },
+    {
+      "type": "archive",
+      "citation": "Shimane Prefecture, “石州半紙” (Sekishū-banshi), traditional crafts page",
+      "url": "https://www.pref.shimane.lg.jp/industry/syoko/sangyo/dentou_kougei/kougei/kougei_46.html"
+    },
+    {
+      "type": "archive",
+      "citation": "Shimane Prefecture, “石州和紙” (Sekishū washi), traditional crafts page",
+      "url": "https://www.pref.shimane.lg.jp/industry/syoko/sangyo/dentou_kougei/kougei/kougei_47.html"
+    },
+    {
+      "type": "reference",
+      "citation": "Association for the Promotion of Traditional Craft Industries, “Sekishu Washi” (kougeihin.jp)",
+      "url": "https://kougeihin.jp/en/craft/0906/"
+    },
+    {
+      "type": "reference",
+      "citation": "UNESCO Intangible Cultural Heritage, “Washi, craftsmanship of traditional Japanese hand-made paper” (2014)",
+      "url": "https://ich.unesco.org/en/RL/washi-craftsmanship-of-traditional-japanese-handmade-paper-01001"
+    },
+    {
+      "type": "archive",
+      "citation": "Jordan Schnitzer Museum of Art, University of Oregon, commentary on Hiroshige III, “Papermaking in Suruga Province”, Dai Nippon Bussan Zue (1877), citing an 1871 account",
+      "url": "https://pages.uoregon.edu/jsmacollections/home/artists/utagawa-hiroshige-iii-1842-1894/papermaking-in-suruga-province.html"
+    },
+    {
+      "type": "academic",
+      "citation": "Shimazaki Mio, “Lamp Oil and the Transformation of Rural Society in Nineteenth-Century Japan,” UrbanScope 10 (2019), pp. 3–9",
+      "url": "https://ocu-omu.repo.nii.ac.jp/record/2017725/files/21852898-10-3.pdf"
+    },
+    {
+      "type": "reference",
+      "citation": "Matsue City, “雲州木綿” (Unshū cotton), local history leaflet",
+      "url": "https://www.city.matsue.lg.jp/material/files/group/32/history_mono_6.pdf"
+    },
+    {
+      "type": "reference",
+      "citation": "Nippon.com, “The World of Washi: Paper That Lasts a Thousand Years” (Echizen)",
+      "url": "https://www.nippon.com/en/views/b02321/the-world-of-washi-paper-that-lasts-a-thousand-years.html"
+    },
+    {
+      "type": "archive",
+      "citation": "National Diet Library, \"The Edo Period's Cherry Blossoms\" (Kaleidoscope of Books, ch. 2), quoting Jikin shō (1733)",
+      "url": "https://ndl.go.jp/kaleido/e/entry/9/2.html"
+    },
+    {
+      "type": "reference",
+      "citation": "The Japanese Paper Place, “Introduction to Sekishu Washi”",
+      "url": "https://japanesepaperplace.com/news/introduction-to-sekishu-washi"
+    }
+  ],
+  "corrections": [],
+  "simplified": "The papermaker is a composite woman in an Iwami village in 1798. The steps follow the plates of *Kamisuki Chōhōki* (1798), a guide printed in Osaka about Iwami paper, compressed into one day. In practice the household split the work between several people over many days, and the film shows the steps through one pair of hands. The division of hanshi as women's work and heavier papers as men's comes from the book's own caption, which says “they say”. The season, the daily output and the domain's rules are left out because no checked source fixed them for Iwami in 1798. The alkali used for cooking the bark is not named. The falling cherry blossom (added at Jordan's request) makes the visible day early spring; the season of the bark harvest and steaming was not checked for Iwami in 1798, so the film's one day may join work from different months."
+}
