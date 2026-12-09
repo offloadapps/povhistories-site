@@ -1,0 +1,48 @@
+{
+  "id": "EP011",
+  "series": "Forgotten Jobs",
+  "title": "The Indigo Pits",
+  "era": "1851",
+  "place": "The dye works of Kano, Sokoto Caliphate (now northern Nigeria)",
+  "post_date": "2027-01-14",
+  "summary": "You dye cloth indigo at a marina in Kano in 1851, the year Heinrich Barth stayed in the town. Shirts are sunk in the dark liquor, drawn out and hung on a rope, dipped and aired for days, then beaten damp on a flat log to a gloss. Barth counted more than two thousand dyeing pots in the town alone.",
+  "sources": [
+    {
+      "type": "primary",
+      "citation": "Heinrich Barth, Travels and Discoveries in North and Central Africa, vol. 2 (New York: Appleton, 1857), chs. XXII and XXV; vol. 1 for the Indigofera note",
+      "url": "https://archive.org/details/travelsdiscoveri21857bart"
+    },
+    {
+      "type": "primary",
+      "citation": "Dixon Denham, Hugh Clapperton and Walter Oudney, Narrative of Travels and Discoveries in Northern and Central Africa in the Years 1822, 1823, and 1824 (London: Murray, 1826), Loggun section",
+      "url": "https://archive.org/details/narrativetravel00browgoog"
+    },
+    {
+      "type": "primary",
+      "citation": "Denham, Clapperton and Oudney (1826), Kouka market, p. 53",
+      "url": "https://archive.org/details/narrativetravel00browgoog"
+    },
+    {
+      "type": "academic",
+      "citation": "Colleen E. Kriger, \"Textile Production and Gender in the Sokoto Caliphate\", Journal of African History 34, no. 3 (1993): 361–401 (abstract and notes)",
+      "url": "https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/textile-production-and-gender-in-the-sokoto-caliphate/28B17D8D797CFC0D3E0A01024A979531"
+    },
+    {
+      "type": "academic",
+      "citation": "Polly Hill, Population, Prosperity and Poverty: Rural Kano 1900 and 1970 (Cambridge UP, 1977), p. 144, as quoted in a Museum of Archaeology and Anthropology record",
+      "url": "https://collections.maa.cam.ac.uk/photographs/466965"
+    },
+    {
+      "type": "reference",
+      "citation": "\"An Empire of Cloth: the textile industry of the Sokoto empire\", African History Extra",
+      "url": "https://www.africanhistoryextra.com/p/an-empire-of-cloth-the-textile-industry"
+    },
+    {
+      "type": "reference",
+      "citation": "Pan-Atlantic University, \"500 Years of Tie and Dye Production\", Google Arts & Culture",
+      "url": "https://artsandculture.google.com/story/7wVRhbHix5iuLA"
+    }
+  ],
+  "corrections": [],
+  "simplified": "The dyer and his single morning are composites. The dyeing place is drawn from Barth's 1851 Kano and Katsina descriptions. The exact construction of Kano's dye pots in 1851 is not described in any source we opened. Steeping times and the beating method come from nearby Hausa and Bornu accounts (Katsina 1851, Logone 1823), not from Kano itself. Both travellers were European visitors. The days of steeping are compressed by a time cut. The glaze material is left unnamed because sources disagree. Enslaved labour was part of the region's 19th-century textile economy. This film follows a free dyer and does not depict it."
+}
