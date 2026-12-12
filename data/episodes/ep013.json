@@ -1,0 +1,53 @@
+{
+  "id": "EP013",
+  "series": "Forgotten Jobs",
+  "title": "The Syrup Pot",
+  "era": "c. 1260",
+  "place": "A pharmacist's shop in Cairo, Egypt",
+  "post_date": "2026-12-23",
+  "summary": "You run a pharmacist's shop in Cairo about 1260. You weigh pepper and saffron, sieve dry stock and boil sugar with rose water into a syrup that goes into vessels on the shelf. Inspectors' manuals checked drugs for fraud, not for cures, and modern labs find some activity in the old remedies but no proof.",
+  "sources": [
+    {
+      "type": "academic",
+      "citation": "Leigh N. Chipman, \"The professional ethics of medieval pharmacists in the Islamic world\", Medicine and Law 21(2) (2002), 321-338, abstract (PMID 12184610)",
+      "url": "https://europepmc.org/article/MED/12184610"
+    },
+    {
+      "type": "academic",
+      "citation": "Chipman, \"Transmission of Knowledge... Pharmacy\", The New East vol. 52, abstract",
+      "url": "https://www.openu.ac.il/new-east/vol52/far_and_middle_east_knowledge_transfer-eng.html"
+    },
+    {
+      "type": "academic",
+      "citation": "Efraim Lev, \"Mediators between Theoretical and Practical Medieval Knowledge: Medical Notebooks from the Cairo Genizah\", Medical History 57(4) (2013) (PMC3865955)",
+      "url": "https://europepmc.org/article/PMC/PMC3865955"
+    },
+    {
+      "type": "primary",
+      "citation": "al-Shayzari, Nihayat al-rutba (\"The Book of the Islamic Market Inspector\"), trans. R. P. Buckley, chapters on apothecaries and syrup makers (late 12th c., Syria). Oxford University Press, 1999 (catalog record).",
+      "url": "https://iucat.iu.edu/iub/2867073"
+    },
+    {
+      "type": "academic",
+      "citation": "Sato Tsugitaka, \"Sugar in the Economic Life of Mamluk Egypt\", Mamluk Studies Review 8.2 (2004)",
+      "url": "https://knowledge.uchicago.edu/records/qwvmm-bwf78/files/MSR_VIII-2_2004-Tsugitaka.pdf"
+    },
+    {
+      "type": "academic",
+      "citation": "Efraim Lev, \"Drugs held and sold by pharmacists of the Jewish community of medieval (11-14th centuries) Cairo according to Cairo Genizah documents\", J Ethnopharmacology (2007), PMID 17113257, abstract",
+      "url": "https://europepmc.org/article/MED/17113257"
+    },
+    {
+      "type": "academic",
+      "citation": "\"The development of Terminalia chebula Retz. in clinical research\", Asian Pac J Trop Biomed (2013), PMID 23620847, abstract",
+      "url": "https://europepmc.org/article/MED/23620847"
+    },
+    {
+      "type": "academic",
+      "citation": "\"Traditional uses, phytochemistry and pharmacology of Chios mastic gum\", J Ethnopharmacology (2020), PMID 32092498, abstract",
+      "url": "https://europepmc.org/article/MED/32092498"
+    }
+  ],
+  "corrections": [],
+  "simplified": "The pharmacist and the morning are composites. The shop's layout, bench and vessels are not documented; scales, sieves, clay and glass come from a Syrian inspector's manual of the late 12th century, not a Cairo shop of 1260. The drug lists are from Cairo's Jewish community, 11th to 14th century, and the film does not say who bought from the shop. The syrup steps are drawn from principles (thickened, sugar or honey, cooked fruit) and the sugar-refining account, not from a recipe in the *Minhaj*, which was not read. The inspector appears as a possibility, not as a documented 1260 event. The film does not claim any remedy cured, does not show a hospital or a prescription's wording, and does not say what the author's faith was. Senna and opium are left out because nothing opened places them in this setting. The pyramids are shown larger than scale, and their visibility from medieval Cairo is uncertain."
+}
